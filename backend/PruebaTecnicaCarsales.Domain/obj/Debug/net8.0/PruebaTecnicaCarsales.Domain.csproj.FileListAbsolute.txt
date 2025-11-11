@@ -1,0 +1,11 @@
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\bin\Debug\net8.0\PruebaTecnicaCarsales.Domain.deps.json
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\bin\Debug\net8.0\PruebaTecnicaCarsales.Domain.dll
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\bin\Debug\net8.0\PruebaTecnicaCarsales.Domain.pdb
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\obj\Debug\net8.0\PruebaTecnicaCarsales.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\obj\Debug\net8.0\PruebaTecnicaCarsales.Domain.AssemblyInfoInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\obj\Debug\net8.0\PruebaTecnicaCarsales.Domain.AssemblyInfo.cs
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\obj\Debug\net8.0\PruebaTecnicaCarsales.Domain.csproj.CoreCompileInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\obj\Debug\net8.0\PruebaTecnicaCarsales.Domain.dll
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\obj\Debug\net8.0\refint\PruebaTecnicaCarsales.Domain.dll
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\obj\Debug\net8.0\PruebaTecnicaCarsales.Domain.pdb
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Domain\obj\Debug\net8.0\ref\PruebaTecnicaCarsales.Domain.dll

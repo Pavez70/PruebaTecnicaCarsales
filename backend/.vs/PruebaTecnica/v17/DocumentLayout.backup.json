@@ -1,0 +1,453 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnica\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|solutionrelative:pruebatecnica\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodebyid\\getepisodebyidresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|solutionrelative:pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodebyid\\getepisodebyidresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodebyid\\getepisodebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|solutionrelative:pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodebyid\\getepisodebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodebyid\\getepisodebyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|solutionrelative:pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodebyid\\getepisodebyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|solutionrelative:pruebatecnica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnica\\controllers\\episodescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|solutionrelative:pruebatecnica\\controllers\\episodescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD3F005F-9C6A-42E4-9703-E339ADC9537B}|PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.infrastructure\\persistence\\rickandmortyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD3F005F-9C6A-42E4-9703-E339ADC9537B}|PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj|solutionrelative:pruebatecnicacarsales.infrastructure\\persistence\\rickandmortyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD3F005F-9C6A-42E4-9703-E339ADC9537B}|PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.infrastructure\\infrastructureserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD3F005F-9C6A-42E4-9703-E339ADC9537B}|PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj|solutionrelative:pruebatecnicacarsales.infrastructure\\infrastructureserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|solutionrelative:pruebatecnicacarsales.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.domain\\models\\info.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|solutionrelative:pruebatecnicacarsales.domain\\models\\info.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.domain\\models\\filterinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|solutionrelative:pruebatecnicacarsales.domain\\models\\filterinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.domain\\models\\episoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|solutionrelative:pruebatecnicacarsales.domain\\models\\episoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.domain\\models\\episode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|solutionrelative:pruebatecnicacarsales.domain\\models\\episode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|solutionrelative:pruebatecnicacarsales.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodes\\getepisodesresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|solutionrelative:pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodes\\getepisodesresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodes\\getepisodesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|solutionrelative:pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodes\\getepisodesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodes\\getepisodeshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|solutionrelative:pruebatecnicacarsales.application\\features\\episodes\\queries\\getepisodes\\getepisodeshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.application\\contracts\\persistence\\irickandmortyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|solutionrelative:pruebatecnicacarsales.application\\contracts\\persistence\\irickandmortyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnica\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|solutionrelative:pruebatecnica\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnica\\pruebatecnica.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|solutionrelative:pruebatecnica\\pruebatecnica.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnica\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|solutionrelative:pruebatecnica\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnica\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|solutionrelative:pruebatecnica\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.application\\pruebatecnicacarsales.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B7F679CC-312F-4209-85E9-3DB423D9EDAC}|PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj|solutionrelative:pruebatecnicacarsales.application\\pruebatecnicacarsales.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnica\\pruebatecnica.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{10B1E0B9-4557-43D0-8DDA-7AE3CA644B81}|PruebaTecnica\\PruebaTecnica.Api.csproj|solutionrelative:pruebatecnica\\pruebatecnica.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD3F005F-9C6A-42E4-9703-E339ADC9537B}|PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.infrastructure\\pruebatecnicacarsales.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FD3F005F-9C6A-42E4-9703-E339ADC9537B}|PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj|solutionrelative:pruebatecnicacarsales.infrastructure\\pruebatecnicacarsales.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|c:\\users\\pablo\\onedrive\\escritorio\\pruebatecnica\\pruebatecnicacarsales.domain\\pruebatecnicacarsales.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{31DAE458-5578-4573-B61E-3F6B13F19CF6}|PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj|solutionrelative:pruebatecnicacarsales.domain\\pruebatecnicacarsales.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 185,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InfrastructureServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Infrastructure\\InfrastructureServiceRegistration.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Infrastructure\\InfrastructureServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Infrastructure\\InfrastructureServiceRegistration.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Infrastructure\\InfrastructureServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:25:05.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EpisodesController.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\Controllers\\EpisodesController.cs",
+              "RelativeDocumentMoniker": "PruebaTecnica\\Controllers\\EpisodesController.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\Controllers\\EpisodesController.cs",
+              "RelativeToolTip": "PruebaTecnica\\Controllers\\EpisodesController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowDQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:37:26.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\Program.cs",
+              "RelativeDocumentMoniker": "PruebaTecnica\\Program.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\Program.cs",
+              "RelativeToolTip": "PruebaTecnica\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:41:25.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetEpisodeByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdHandler.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdHandler.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdHandler.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdHandler.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:55:16.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetEpisodeByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdQuery.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdQuery.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdQuery.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:54:44.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetEpisodeByIdResponse.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdResponse.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdResponse.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdResponse.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodeById\\GetEpisodeByIdResponse.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:54:52.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PruebaTecnica\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PruebaTecnica\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T21:04:47.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RickAndMortyService.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Infrastructure\\Persistence\\RickAndMortyService.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Infrastructure\\Persistence\\RickAndMortyService.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Infrastructure\\Persistence\\RickAndMortyService.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Infrastructure\\Persistence\\RickAndMortyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:27:23.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Info.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Models\\Info.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Domain\\Models\\Info.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Models\\Info.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Domain\\Models\\Info.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T00:51:27.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FilterInfo.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Models\\FilterInfo.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Domain\\Models\\FilterInfo.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Models\\FilterInfo.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Domain\\Models\\FilterInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T02:12:11.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EpisodeResponse.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Models\\EpisodeResponse.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Domain\\Models\\EpisodeResponse.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Models\\EpisodeResponse.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Domain\\Models\\EpisodeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T00:51:08.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Episode.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Models\\Episode.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Domain\\Models\\Episode.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Models\\Episode.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Domain\\Models\\Episode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:21:31.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:46:45.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetEpisodesResponse.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesResponse.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesResponse.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesResponse.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesResponse.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T22:46:44.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\Class1.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T02:21:52.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetEpisodesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesQuery.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesQuery.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesQuery.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T22:47:07.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetEpisodesHandler.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesHandler.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesHandler.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesHandler.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Application\\Features\\Episodes\\Queries\\GetEpisodes\\GetEpisodesHandler.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAYwEAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T22:47:21.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IRickAndMortyService.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Contracts\\Persistence\\IRickAndMortyService.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Application\\Contracts\\Persistence\\IRickAndMortyService.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\Contracts\\Persistence\\IRickAndMortyService.cs",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Application\\Contracts\\Persistence\\IRickAndMortyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:30:09.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "PruebaTecnica\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\WeatherForecast.cs",
+              "RelativeToolTip": "PruebaTecnica\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T02:04:40.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PruebaTecnica.Api.http",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\PruebaTecnica.Api.http",
+              "RelativeDocumentMoniker": "PruebaTecnica\\PruebaTecnica.Api.http",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\PruebaTecnica.Api.http",
+              "RelativeToolTip": "PruebaTecnica\\PruebaTecnica.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-10T21:10:55.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\appsettings.json",
+              "RelativeDocumentMoniker": "PruebaTecnica\\appsettings.json",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\appsettings.json",
+              "RelativeToolTip": "PruebaTecnica\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T02:21:02.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "PruebaTecnica\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "PruebaTecnica\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:36:59.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PruebaTecnicaCarsales.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Application\\PruebaTecnicaCarsales.Application.csproj",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T01:39:12.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PruebaTecnica.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\PruebaTecnica.Api.csproj",
+              "RelativeDocumentMoniker": "PruebaTecnica\\PruebaTecnica.Api.csproj",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnica\\PruebaTecnica.Api.csproj",
+              "RelativeToolTip": "PruebaTecnica\\PruebaTecnica.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T01:45:44.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PruebaTecnicaCarsales.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Infrastructure\\PruebaTecnicaCarsales.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T21:25:29.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PruebaTecnicaCarsales.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj",
+              "RelativeDocumentMoniker": "PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj",
+              "ToolTip": "C:\\Users\\pablo\\OneDrive\\Escritorio\\pruebaTecnica\\PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj",
+              "RelativeToolTip": "PruebaTecnicaCarsales.Domain\\PruebaTecnicaCarsales.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T21:20:43.727Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

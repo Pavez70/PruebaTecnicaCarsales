@@ -1,0 +1,15 @@
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\bin\Debug\net8.0\PruebaTecnicaCarsales.Application.deps.json
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\bin\Debug\net8.0\PruebaTecnicaCarsales.Application.dll
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\bin\Debug\net8.0\PruebaTecnicaCarsales.Application.pdb
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\PruebaTecnicaCarsales.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\PruebaTecnicaCarsales.Application.AssemblyInfoInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\PruebaTecnicaCarsales.Application.AssemblyInfo.cs
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\PruebaTecnicaCarsales.Application.csproj.CoreCompileInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\PruebaTecnicaCarsales.Application.dll
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\refint\PruebaTecnicaCarsales.Application.dll
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\PruebaTecnicaCarsales.Application.pdb
+C:\Users\pablo\OneDrive\Escritorio\PruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\ref\PruebaTecnicaCarsales.Application.dll
+C:\Users\pablo\OneDrive\Escritorio\pruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\PruebaTecnicaCarsales.Application.csproj.AssemblyReference.cache
+C:\Users\pablo\OneDrive\Escritorio\pruebaTecnica\PruebaTecnicaCarsales.Application\bin\Debug\net8.0\PruebaTecnicaCarsales.Domain.dll
+C:\Users\pablo\OneDrive\Escritorio\pruebaTecnica\PruebaTecnicaCarsales.Application\bin\Debug\net8.0\PruebaTecnicaCarsales.Domain.pdb
+C:\Users\pablo\OneDrive\Escritorio\pruebaTecnica\PruebaTecnicaCarsales.Application\obj\Debug\net8.0\PruebaTe.3EDC62FE.Up2Date
